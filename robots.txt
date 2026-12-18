@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cpconsultings.me/sitemap.xml
